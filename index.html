@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Never Sleep Store 24×7 — Mohali Flagship &amp; Franchise Partner Program</title>
-  <meta name="description" content="Mohali's proven 24×7 convenience store since 2022. Now partnering 1 store at a time — ₹0 royalty up to ₹6L sales, 30.5% effective margin, and in-house Store OS." />
+  <title>Never Sleep Store 24×7 — Open Now in Phase 5, Mohali</title>
+  <meta name="description" content="Open now, 24 hours a day in Phase 5, Mohali. Groceries, chilled drinks, snacks, imported finds & midnight cravings — rated 4.4★ on Google Maps. Franchise applications open." />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,414 +12,250 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- TOP LIVE STATUS BAR -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div class="topbar-live">
-        <span class="pulse-dot"></span>
-        <span>Open Now — Mohali Phase 5 · 24×7 · 365 Days</span>
-      </div>
-      <div class="topbar-right">
-        <a href="tel:+919255570777">+91 92555 70777</a>
-        <span class="sep">·</span>
-        <a href="#apply" class="topbar-highlight">Franchise Applications Open →</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- STICKY HEADER -->
+  <!-- STICKY CLEAN HEADER -->
   <header class="header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand">
-        <img src="assets/logo-white.png" alt="Never Sleep Convenience Store" />
+      <a href="#top" class="brand" aria-label="Never Sleep Convenience Store">
+        <img src="assets/logo-purple.png" alt="Never Sleep Convenience Store" class="logo-light" />
+        <img src="assets/logo-white.png" alt="Never Sleep Convenience Store" class="logo-dark" />
       </a>
+
       <nav class="nav" id="navMenu">
-        <a href="#store">The Store</a>
-        <a href="#one-partner">1-Partner Model</a>
-        <a href="#numbers">Real Numbers</a>
-        <a href="#software">Our Software</a>
-        <a href="#visit">Visit @ 3 AM</a>
+        <a href="#stock">What We Stock</a>
+        <a href="#why">Why Us</a>
+        <a href="#franchise">Franchise Open</a>
+        <a href="#visit">Visit Store</a>
       </nav>
+
       <div class="header-actions">
-        <a href="https://wa.me/919255570777?text=Hi%20Never%20Sleep%20Team%2C%20I%20would%20like%20to%20know%20more%20about%20the%20franchise." target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp</a>
-        <a href="#apply" class="btn btn-gold">Apply for Franchise</a>
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode" title="Switch light / dark mode">
+          <span class="ico-sun">☀️</span>
+          <span class="ico-moon">🌙</span>
+        </button>
+        <a href="https://wa.me/919255570777?text=Hi%20Never%20Sleep%20Store%2C%20I%20would%20like%20to%20check%20an%20item." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Us</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- HERO SECTION -->
+    <!-- B2C JAW-DROPPING BRIGHT "OPEN NOW" HERO -->
     <section class="hero">
-      <div class="hero-glow"></div>
-      <div class="hero-grid-bg"></div>
+      <div class="hero-ambient"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="pulse-dot"></span>
-            EST. 2022 · PHASE 5, MOHALI · 4.6 ★ RATED
+          <div class="open-now-pill">
+            <span class="live-dot"></span>
+            <strong>OPEN NOW</strong>
+            <span class="sep">·</span>
+            <span id="mohaliTime">24 Hours · Phase 5, Mohali</span>
           </div>
-          <h1>Open 24 Hours.<br>Built To Grow <span>Profitably.</span></h1>
+
+          <h1>Open 24 Hours.<br><span>Because Your Needs</span><br>Never Sleep.</h1>
+
           <p class="hero-sub">
-            Mohali's proven 24×7 neighbourhood convenience flagship — now expanding with a strict rule: <strong>one franchise partner at a time</strong>, from scratch to profitability.
+            Morning milk runs, chilled midnight drinks, imported chocolates &amp; everyday essentials — right around the corner in Phase 5, Mohali. Every single day of the year.
           </p>
+
           <div class="hero-ctas">
-            <a href="#apply" class="btn btn-gold btn-lg">Apply for Franchise →</a>
-            <a href="assets/Never-Sleep-Franchise-Partner-Kit-v24.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Download Partner Kit (PDF)</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Never+Sleep+Store+24x7+SCF+9+Phase+5+Mohali" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Get Directions →</a>
+            <a href="tel:+919255570777" class="btn btn-soft btn-lg">Call 092555 70777</a>
           </div>
-          <div class="hero-local">
-            Looking to shop right now?
-            <a href="https://www.google.com/maps/search/?api=1&query=Never+Sleep+Store+24x7+SCF+9+Phase+5+Mohali" target="_blank" rel="noopener">Get Mohali Directions</a> ·
-            <a href="tel:+919255570777">Call Store</a>
+
+          <!-- GOOGLE MAPS RATING + SOCIALS ROW -->
+          <div class="trust-row">
+            <a href="https://maps.google.com/?cid=14056000247931827379" target="_blank" rel="noopener" class="gmaps-pill">
+              <span class="g-badge">G</span>
+              <span class="stars">★★★★★</span>
+              <strong>4.4</strong>
+              <span class="rev-cnt">(50 Google Reviews)</span>
+            </a>
+
+            <div class="social-pills">
+              <a href="https://www.instagram.com/neversleepstore.01" target="_blank" rel="noopener" class="soc-btn ig">
+                <span>Instagram</span>
+              </a>
+              <a href="https://www.facebook.com/neversleepstore.01" target="_blank" rel="noopener" class="soc-btn fb">
+                <span>Facebook</span>
+              </a>
+            </div>
           </div>
         </div>
 
         <div class="hero-visual">
-          <div class="hero-frame">
-            <img src="assets/aisle.jpg" alt="Inside Never Sleep 24x7 Convenience Store in Phase 5 Mohali" />
-            <div class="hero-frame-grad"></div>
-            <div class="float-badge top-left">
-              <strong>OPEN 24×7</strong>
-              <span>Never closed · 365 days</span>
-            </div>
-            <div class="float-badge bottom-right gold">
-              <strong>65% Night Demand</strong>
-              <span>9 PM – 9 AM revenue peak</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- KEY VERIFIED PROOF STRIP -->
-      <div class="container">
-        <div class="proof-strip">
-          <div class="proof-item">
-            <strong>Est. 2022</strong>
-            <span>Live Flagship · Mohali</span>
-          </div>
-          <div class="proof-item">
-            <strong>3,000+</strong>
-            <span>Curated High-Margin SKUs</span>
-          </div>
-          <div class="proof-item accent">
-            <strong>30.5%</strong>
-            <span>Effective Gross Margin</span>
-          </div>
-          <div class="proof-item accent">
-            <strong>₹0 Royalty</strong>
-            <span>Up to ₹6L Monthly Sales</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- THE STORE & CURATED SHELF MIX (CLEAN LIGHT BAND FOR RHYTHM) -->
-    <section class="section section-light" id="store">
-      <div class="container">
-        <div class="section-head split">
-          <div>
-            <span class="kicker">WHAT MAKES THE SHELVES WORK</span>
-            <h2>Not a 12% Kirana.<br>A Curated 24×7 Convenience Mix.</h2>
-          </div>
-          <p class="lead">
-            From 7 AM milk runs to 3 AM cravings, every shelf is tuned to the local neighbourhood — combining fast-moving impulse staples with 30%–55% margin D2C, imported &amp; fresh categories.
-          </p>
-        </div>
-
-        <!-- 3 CURATED CATEGORY PILLARS -->
-        <div class="shelf-grid">
-          <div class="shelf-card">
-            <div class="shelf-top">
-              <span class="shelf-tag">FAST-MOVING FOOTFALL</span>
-              <span class="shelf-margin">Daily Pull</span>
-            </div>
-            <h3>Everyday Essentials &amp; Impulse</h3>
-            <p>Dairy, bakery, water, soda, ice, chocolates, chips &amp; late-night cravings that bring customers back 3–4 times a week.</p>
-          </div>
-          <div class="shelf-card">
-            <div class="shelf-top">
-              <span class="shelf-tag purple">NEW-AGE D2C</span>
-              <span class="shelf-margin">~30% Margin</span>
-            </div>
-            <h3>Shark Tank &amp; Trending Brands</h3>
-            <p>High-demand modern Indian snack, beverage &amp; healthy-eating brands that youth and PG/flat residents actively look for.</p>
-          </div>
-          <div class="shelf-card featured">
-            <div class="shelf-top">
-              <span class="shelf-tag gold">HIGH-MARGIN ENGINE</span>
-              <span class="shelf-margin">50%–55%</span>
-            </div>
-            <h3>Imported Finds &amp; Fresh F&amp;B</h3>
-            <p>Global chocolates, rare energy drinks, chilled treats, ice cream cakes &amp; grab-and-go F&amp;B driving our 30.5% effective margin.</p>
-          </div>
-        </div>
-
-        <!-- REAL BRAND LOGOS WALL -->
-        <div class="brand-wall">
-          <div class="brand-wall-label">BRANDS STOCKED ACROSS OUR SHELVES</div>
-          <div class="brand-logos">
-            <div class="blogo"><img src="assets/brands/cadbury-dairy-milk.png" alt="Cadbury" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/kitkat.svg" alt="KitKat" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/lays.png" alt="Lays" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/pringles.png" alt="Pringles" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/skippi.png" alt="Skippi" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/beyond-snack.png" alt="Beyond Snack" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/lets-try.png" alt="Let's Try" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/alpino.png" alt="Alpino" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/mrbeast-feastables.png" alt="Feastables" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/starbucks.svg" alt="Starbucks" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/monster-energy.png" alt="Monster Energy" loading="lazy" /></div>
-            <div class="blogo"><img src="assets/brands/lotus-biscoff.png" alt="Lotus Biscoff" loading="lazy" /></div>
-          </div>
-        </div>
-
-        <!-- REAL STORE PHOTO STRIP -->
-        <div class="gallery-strip">
-          <figure class="gcard">
-            <img src="assets/front2.jpg" alt="Never Sleep Mohali Storefront at Night" loading="lazy" />
-            <figcaption>Flagship Storefront · Phase 5, Mohali</figcaption>
-          </figure>
-          <figure class="gcard">
-            <img src="assets/shelves.jpg" alt="Curated Imported and D2C Shelves" loading="lazy" />
-            <figcaption>3,000+ Organized SKUs</figcaption>
-          </figure>
-          <figure class="gcard">
-            <img src="assets/fridge.jpg" alt="Chilled Beverages and Ice Cream" loading="lazy" />
-            <figcaption>24×7 Chilled Drinks &amp; Ice</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMPLETELY REDESIGNED "1 PARTNER AT A TIME" SECTION (REPLACES "FEWER STORES. STRONGER STORES.") -->
-    <section class="section section-dark one-partner" id="one-partner">
-      <div class="container">
-        <div class="op-hero">
-          <div class="op-copy">
-            <span class="kicker-pill">OUR FRANCHISE PHILOSOPHY</span>
-            <h2>We Don't Sell 100 Stores.<br>We Build <span>One Profitable Store</span> At A Time.</h2>
-            <p class="op-lead">
-              Most franchise brands rush to sign dozens of outlets — some survive, many struggle. We do the exact opposite.
-            </p>
-            <div class="op-rule-box">
-              <div class="op-rule-badge">THE STRICT RULE</div>
-              <p>
-                We take on <strong>only ONE franchise outlet at a time</strong>. Our team stays locked into your store — location, setup, inventory, staff, and daily operations — until your store is established and moving solidly into profitability. <strong>Only then do we consider opening the next outlet.</strong>
-              </p>
-            </div>
-            <div class="op-compare">
-              <div class="cmp-bad">
-                <span>✗ TYPICAL FRANCHISE BRANDS</span>
-                <strong>Sell 50 signboards → disappear after launch</strong>
-              </div>
-              <div class="cmp-good">
-                <span>✓ NEVER SLEEP MODEL</span>
-                <strong>1 partner at a time → hands-on until profitable</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="founder-card">
-            <div class="founder-photo-wrap">
-              <img src="assets/harsh-lobby.jpg" alt="Harsh Mehta, Founder of Never Sleep Store" loading="lazy" />
-              <div class="founder-grad"></div>
-              <div class="founder-meta">
-                <strong>Harsh Mehta</strong>
-                <span>Founder · Never Sleep Store 24×7</span>
-              </div>
-            </div>
-            <blockquote class="founder-quote">
-              "Franchising isn't about expanding a signboard count. It's about building a sustainable, profitable business together with the right partner. Don't take my word for it — walk into our Mohali store unannounced at 3 AM."
-            </blockquote>
-          </div>
-        </div>
-
-        <!-- 4-STAGE SCRATCH-TO-PROFIT ROADMAP -->
-        <div class="roadmap-head">
-          <span class="kicker-gold">HOW WE BUILD WITH YOU — SCRATCH TO PROFIT</span>
-          <h3>4 Stages Before We Ever Think About The Next Store</h3>
-        </div>
-        <div class="roadmap-grid">
-          <div class="step-card">
-            <div class="step-num">01</div>
-            <h4>Location &amp; Catchment Audit</h4>
-            <p>Works in PGs, flat societies &amp; residential hubs — not just expensive posh high-streets. We verify 500–600 sq ft sites for real night &amp; day demand.</p>
-          </div>
-          <div class="step-card">
-            <div class="step-num">02</div>
-            <h4>Store Setup &amp; Shelf Planogram</h4>
-            <p>Complete 2D layout, branding, refrigeration, licensing support &amp; location-tuned inventory planning so shelves carry high-margin winners from day one.</p>
-          </div>
-          <div class="step-card">
-            <div class="step-num">03</div>
-            <h4>Staffing, SOPs &amp; Our Software</h4>
-            <p>24×7 shift management training plus our ready, in-house store software tracking live stock, bill-wise margins, dead stock &amp; cash sessions.</p>
-          </div>
-          <div class="step-card highlight">
-            <div class="step-num">04</div>
-            <h4>Profitable Before Outlet #Next</h4>
-            <p>Active day-to-day operational handholding until your store reaches healthy profitability. We do not split attention across multiple new openings.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- REAL VERIFIED NUMBERS + INTERACTIVE ROYALTY ESTIMATOR -->
-    <section class="section section-mid" id="numbers">
-      <div class="container">
-        <div class="section-head center">
-          <span class="kicker-gold">VERIFIED ECONOMICS · BROCHURE V24</span>
-          <h2>Transparent Numbers. <span>Zero Hype.</span></h2>
-          <p class="lead">Every number below comes directly from our live Mohali flagship and published Franchise Partner Kit.</p>
-        </div>
-
-        <div class="econ-grid">
-          <!-- LEFT: SETUP & DAY/NIGHT SPLIT -->
-          <div class="econ-panel">
-            <h3>Unit Economics Snapshot</h3>
-            <div class="kv-list">
-              <div class="kv-row">
-                <span>Store Area Required</span>
-                <strong>500 – 600 sq ft</strong>
-              </div>
-              <div class="kv-row">
-                <span>Total Estimated Setup</span>
-                <strong>₹22 – 29 Lakhs</strong>
-              </div>
-              <div class="kv-sub">Interior ₹12–16L · Inventory ₹7–10L · Franchise Fee ₹3L</div>
-              <div class="kv-row">
-                <span>Effective Gross Margin</span>
-                <strong class="gold">30.5% <small>(31.2% weighted)</small></strong>
-              </div>
-              <div class="kv-row">
-                <span>Illustrative Monthly Profit</span>
-                <strong class="gold">₹1.2 – 2.0 Lakhs</strong>
-              </div>
-              <div class="kv-row">
-                <span>Illustrative Payback</span>
-                <strong>18 – 24 Months</strong>
-              </div>
-            </div>
-
-            <div class="split-box">
-              <div class="split-title">Same Rent. Double The Hours. 65% Night Revenue.</div>
-              <div class="split-bar">
-                <div class="sb-day">DAY 35% (9 AM–9 PM)</div>
-                <div class="sb-night">NIGHT 65% (9 PM–9 AM)</div>
-              </div>
-            </div>
-
-            <div class="market-pill">
-              <strong>India Convenience Market (IMARC):</strong> $15.7B (2025) → <span>$31.5B by 2033</span> (9.1% CAGR)
-            </div>
-          </div>
-
-          <!-- RIGHT: INTERACTIVE ROYALTY CALCULATOR -->
-          <div class="econ-panel calc-panel">
-            <div class="calc-badge">PARTNER-FIRST ROYALTY SLAB</div>
-            <h3>Interactive Monthly Royalty Check</h3>
-            <p class="calc-desc">Slide your store's monthly sales to see why we charge <strong>₹0 royalty</strong> while you build momentum.</p>
-
-            <div class="slider-wrap">
-              <div class="slider-top">
-                <span>Monthly Store Sales</span>
-                <strong id="salesVal">₹6.0 Lakhs</strong>
-              </div>
-              <input type="range" id="salesSlider" min="3" max="15" step="0.5" value="6" />
-              <div class="slider-ticks">
-                <span>₹3L</span><span>₹6L (₹0 zone)</span><span>₹10L</span><span>₹15L</span>
-              </div>
-            </div>
-
-            <div class="calc-output">
-              <div class="calc-box hi">
-                <span>Monthly Royalty Paid</span>
-                <strong id="royaltyOut">₹0</strong>
-                <small id="royaltyNote">0% — Free up to ₹6L sales/mo</small>
-              </div>
-              <div class="calc-box">
-                <span>Est. Gross Margin (30.5%)</span>
-                <strong id="grossOut">₹1.83L</strong>
-                <small>Before rent, staff &amp; utilities</small>
-              </div>
-            </div>
-
-            <ul class="slab-list">
-              <li><span>Up to ₹6L / month</span><strong>₹0 (0%)</strong></li>
-              <li><span>₹6L – ₹10L / month</span><strong>3% of monthly sales</strong></li>
-              <li><span>Above ₹10L / month</span><strong>₹30,000 + 1% above ₹10L</strong></li>
-            </ul>
-            <p class="disclaimer">*Illustrative figures grounded in our Mohali flagship. Actual results depend on location, rent, and partner execution.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- OUR IN-HOUSE SOFTWARE (STORE OS) -->
-    <section class="section section-dark software-sec" id="software">
-      <div class="container">
-        <div class="section-head split">
-          <div>
-            <span class="kicker-gold">ALREADY BUILT · INCLUDED WITH YOUR STORE</span>
-            <h2>Hamara Khud Ka Software.<br>Built For Real Counter Work.</h2>
-          </div>
-          <p class="lead">
-            Not off-the-shelf billing bloat. Built in-house from running our own 24×7 Mohali counter — handed to you ready on Day 1.
-          </p>
-        </div>
-
-        <div class="os-layout">
-          <div class="os-screen">
-            <div class="browser-bar">
-              <i></i><i></i><i></i>
-              <span>Never Sleep Store OS · Live Admin Dashboard</span>
-            </div>
-            <img src="assets/store-os.png" alt="Never Sleep In-House Store OS Dashboard" loading="lazy" />
-          </div>
-          <div class="os-features">
-            <div class="osf">
-              <strong>Fast Barcode Billing</strong>
-              <p>Zero queue friction during peak midnight rushes with duplicate control and crisp GST-ready invoices.</p>
-            </div>
-            <div class="osf">
-              <strong>Bill-Wise Profit &amp; Margin</strong>
-              <p>See live sales, purchase cost, exact margin %, and average ticket size — shift by shift, hour by hour.</p>
-            </div>
-            <div class="osf">
-              <strong>Non-Moving Stock Alerts</strong>
-              <p>Automatic 30, 60, 90 &amp; 180-day stock ageing reports so your capital never gets stuck in slow shelves.</p>
-            </div>
-            <div class="osf">
-              <strong>Cash Session &amp; Staff Control</strong>
-              <p>Clean shift handovers, UPI/cash reconciliation, and expense tracking from your phone anywhere.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FRANCHISE APPLICATION + PARTNER KIT DOWNLOAD -->
-    <section class="section section-apply" id="apply">
-      <div class="container">
-        <div class="apply-card">
-          <div class="apply-left">
-            <span class="kicker-pill">LIMITED · 1 PARTNER SLOT AT A TIME</span>
-            <h2>Let's Build One Profitable Store Together.</h2>
-            <p>
-              Tell us about your city and space. Harsh personally reviews every serious enquiry — no pushy sales funnel, just a straight partner conversation.
-            </p>
-            <div class="kit-preview">
-              <img src="assets/p01.png" alt="Never Sleep 19-Page Franchise Partner Kit v24" loading="lazy" />
+          <div class="hero-card">
+            <img src="assets/aisle.jpg" alt="Inside Never Sleep 24x7 Store in Phase 5 Mohali" />
+            <div class="hero-float top">
+              <span class="live-dot"></span>
               <div>
-                <strong>19-Page Franchise Partner Kit</strong>
-                <span>Full capex, SKU mix, margin math &amp; royalty breakdown</span>
-                <a href="assets/Never-Sleep-Franchise-Partner-Kit-v24.pdf" target="_blank" rel="noopener" class="kit-link">Download PDF Blueprint →</a>
+                <strong>OPEN RIGHT NOW</strong>
+                <span>Never Closed · 365 Days</span>
               </div>
+            </div>
+            <div class="hero-float bottom">
+              <strong>SCF 9, Phase 5</strong>
+              <span>Mohali · Est. 2022</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE "WHAT WE STOCK" + CLICKABLE BRAND LOGOS (+ MANY MORE) -->
+    <section class="section" id="stock">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">FIND IT WHEN YOU NEED IT</span>
+          <h2>Tap a Category to Peek Inside.</h2>
+          <p class="lead">From daily groceries to rare imported treats — click any aisle below to see popular brands stocked in-store.</p>
+        </div>
+
+        <div class="cat-grid" id="catGrid" role="tablist" aria-label="Store Categories">
+          <button class="cat-card active" data-cat="imported" role="tab" aria-selected="true">
+            <span class="cat-ico pu">🍫</span>
+            <div>
+              <strong>Imported &amp; Global</strong>
+              <span>Rare drinks &amp; chocolates</span>
+            </div>
+            <span class="chev">›</span>
+          </button>
+
+          <button class="cat-card" data-cat="snacks" role="tab" aria-selected="false">
+            <span class="cat-ico am">🍪</span>
+            <div>
+              <strong>Snacks &amp; Munchies</strong>
+              <span>Sweet, salty &amp; midnight hits</span>
+            </div>
+            <span class="chev">›</span>
+          </button>
+
+          <button class="cat-card" data-cat="drinks" role="tab" aria-selected="false">
+            <span class="cat-ico gr">❄️</span>
+            <div>
+              <strong>Chilled Drinks &amp; Energy</strong>
+              <span>Ice-cold, ready 24×7</span>
+            </div>
+            <span class="chev">›</span>
+          </button>
+
+          <button class="cat-card" data-cat="trending" role="tab" aria-selected="false">
+            <span class="cat-ico pu">⚡</span>
+            <div>
+              <strong>Trending &amp; D2C Finds</strong>
+              <span>Shark Tank &amp; viral favourites</span>
+            </div>
+            <span class="chev">›</span>
+          </button>
+
+          <button class="cat-card" data-cat="daily" role="tab" aria-selected="false">
+            <span class="cat-ico gr">🥛</span>
+            <div>
+              <strong>Daily Groceries &amp; Dairy</strong>
+              <span>Milk, bread, eggs &amp; pantry</span>
+            </div>
+            <span class="chev">›</span>
+          </button>
+
+          <button class="cat-card" data-cat="party" role="tab" aria-selected="false">
+            <span class="cat-ico am">🎉</span>
+            <div>
+              <strong>Party, Cakes &amp; More</strong>
+              <span>Ice cream cakes, ice &amp; essentials</span>
+            </div>
+            <span class="chev">›</span>
+          </button>
+        </div>
+
+        <!-- EXPANDED BRAND DRAWER FOR SELECTED CATEGORY -->
+        <div class="brand-drawer" id="brandDrawer">
+          <div class="drawer-top">
+            <div>
+              <h3 id="drawerTitle">Imported &amp; Global</h3>
+              <p id="drawerDesc">Special flavours from around the world — stocked fresh in Mohali.</p>
+            </div>
+            <span class="not-exhaustive">+ Many More Brands In-Store</span>
+          </div>
+          <div class="drawer-logos" id="drawerLogos"></div>
+          <div class="drawer-foot">
+            <span>Looking for a specific brand or flavour?</span>
+            <a href="https://wa.me/919255570777?text=Hi%20Never%20Sleep%20Store%2C%20do%20you%20have%20this%20item%20in%20stock%3F" target="_blank" rel="noopener">Ask us on WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY MOHALI LOVES US + PUSH SOCIALS -->
+    <section class="section section-tint" id="why">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">WHY NEVER SLEEP</span>
+          <h2>Simple, Fast &amp; Always Open.</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">24×7</div>
+            <h3>Really Open at 3 AM</h3>
+            <p>Weekdays, weekends, rain or holidays — lights on and shelves stocked whenever you need us.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">3,000+</div>
+            <h3>Everyday + Rare Finds</h3>
+            <p>Pick up morning essentials and international treats under one roof in two minutes flat.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">4.4 ★</div>
+            <h3>Trusted in Phase 5</h3>
+            <p>Rated 4.4★ across 50 Google Maps reviews by Mohali locals since opening in 2022.</p>
+          </div>
+        </div>
+
+        <!-- SOCIALS PUSH BANNER -->
+        <div class="social-banner">
+          <div>
+            <span class="kicker">FOLLOW OUR 24×7 JOURNEY</span>
+            <h3>New Drops, Late-Night Runs &amp; Store Updates.</h3>
+            <p>Follow us on Instagram &amp; Facebook to see fresh imported restocks first.</p>
+          </div>
+          <div class="social-cta-group">
+            <a href="https://www.instagram.com/neversleepstore.01" target="_blank" rel="noopener" class="btn btn-ig btn-lg">Follow @neversleepstore.01</a>
+            <a href="https://www.facebook.com/neversleepstore.01" target="_blank" rel="noopener" class="btn btn-fb btn-lg">Follow on Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLEAN, CALM "OPEN FOR FRANCHISE" APPLICATION SECTION (NO PDF, NO CLUTTER) -->
+    <section class="section" id="franchise">
+      <div class="container">
+        <div class="franchise-shell">
+          <div class="fran-left">
+            <div class="fran-pill">★ NOW OPEN FOR FRANCHISE</div>
+            <h2>One Partner At A Time.<br>Built To Succeed.</h2>
+            <p class="fran-lead">
+              Our goal isn't to open 100 stores overnight. We partner with <strong>one franchise owner at a time</strong> — working hands-on from location selection, setup, inventory, and staff training to our in-house store software — until that outlet is established and profitable. Only then do we consider the next.
+            </p>
+
+            <div class="founder-mini">
+              <img src="assets/harsh-lobby.jpg" alt="Harsh Mehta, Founder of Never Sleep Store" loading="lazy" />
+              <div>
+                <strong>Harsh Mehta · Founder</strong>
+                <span>"Walk into our Mohali store unannounced at 3 AM and see it live before we talk."</span>
+              </div>
+            </div>
+
+            <div class="fran-points">
+              <div>✓ 1 focused partner at a time</div>
+              <div>✓ Scratch-to-profit handholding</div>
+              <div>✓ Ready in-house store software</div>
             </div>
           </div>
 
-          <form class="apply-form" id="franchiseForm">
-            <div class="form-grid">
+          <form class="fran-form" id="franchiseForm">
+            <h3>Franchise Application</h3>
+            <p class="form-sub">Reviewed personally by Harsh — a real partner conversation, not a sales funnel.</p>
+
+            <div class="fgrid">
               <label>
                 <span>Full Name *</span>
                 <input type="text" name="name" required placeholder="Your name" />
@@ -429,60 +265,58 @@
                 <input type="tel" name="phone" required placeholder="+91 98XXX XXXXX" />
               </label>
               <label>
-                <span>City &amp; Area *</span>
-                <input type="text" name="city" required placeholder="e.g. Chandigarh / Zirakpur / Pune" />
+                <span>City / State *</span>
+                <input type="text" name="city" required placeholder="e.g. Mohali / Chandigarh" />
               </label>
               <label>
-                <span>Space Status *</span>
+                <span>Location Status *</span>
                 <select name="space" required>
-                  <option value="">Select space status</option>
-                  <option value="Own a shop (500+ sq ft)">Own a shop (500+ sq ft)</option>
-                  <option value="Shortlisted / Renting">Shortlisted / Ready to rent</option>
-                  <option value="Need location help">Need location audit help</option>
+                  <option value="">Select one</option>
+                  <option value="Own a location">I own a suitable space</option>
+                  <option value="Shortlisted a location">I have shortlisted a space</option>
+                  <option value="Exploring locations">Still exploring locations</option>
                 </select>
               </label>
             </div>
+
             <label class="full">
-              <span>Involvement &amp; Notes</span>
-              <textarea name="notes" rows="3" placeholder="Tell us about your locality (PG, flats, market) and whether you will run the store hands-on..."></textarea>
+              <span>Tell us about yourself &amp; your area</span>
+              <textarea name="notes" rows="3" placeholder="Locality type, hands-on involvement, or any questions..."></textarea>
             </label>
-            <button type="submit" class="btn btn-gold btn-lg full-btn">Send Application on WhatsApp →</button>
-            <p class="form-note">Opens a pre-filled WhatsApp message directly to Harsh (+91 92555 70777). Zero spam.</p>
+
+            <button type="submit" class="btn btn-primary btn-lg full-btn">Apply via WhatsApp →</button>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- VISIT US AT 3 AM -->
-    <section class="section section-light visit-sec" id="visit">
+    <!-- VISIT US + GOOGLE MAPS -->
+    <section class="section section-tint" id="visit">
       <div class="container visit-grid">
         <div>
-          <span class="kicker">SEE IT LIVE BEFORE YOU DECIDE</span>
-          <h2>Walk In Unannounced.<br>Even At 3:00 AM.</h2>
-          <p class="lead">
-            The best proof of a 24×7 business is watching it run at night. Drop by our Phase 5 Mohali flagship any hour of the day or night.
-          </p>
-          <div class="visit-cards">
-            <div class="vcard">
-              <strong>Flagship Address</strong>
-              <span>SCF 9, Phase 5, Sector 59, Mohali, Punjab 160059</span>
-            </div>
-            <div class="vcard">
-              <strong>Direct Call &amp; WhatsApp</strong>
-              <a href="tel:+919255570777">+91 92555 70777</a>
-            </div>
+          <span class="kicker">DROP BY ANYTIME</span>
+          <h2>SCF 9, Phase 5, Mohali.</h2>
+          <p class="lead">Near Bhena da Dhaba, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059. Open 24 hours, every day.</p>
+
+          <div class="contact-list">
+            <a href="tel:+919255570777" class="ccard">
+              <span>Call Anytime</span>
+              <strong>+91 92555 70777</strong>
+            </a>
+            <a href="https://maps.google.com/?cid=14056000247931827379" target="_blank" rel="noopener" class="ccard">
+              <span>Google Maps Rating</span>
+              <strong>4.4 ★★★★★ (50 Reviews)</strong>
+            </a>
           </div>
-          <div class="visit-btns">
-            <a href="https://www.google.com/maps/search/?api=1&query=Never+Sleep+Store+24x7+SCF+9+Phase+5+Mohali" target="_blank" rel="noopener" class="btn btn-dark">Open in Google Maps →</a>
-            <a href="tel:+919255570777" class="btn btn-outline-dark">Call +91 92555 70777</a>
+
+          <div class="visit-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Never+Sleep+Store+24x7+SCF+9+Phase+5+Mohali" target="_blank" rel="noopener" class="btn btn-primary">Open in Google Maps →</a>
+            <a href="mailto:neversleepstore247@gmail.com" class="btn btn-soft">Email Store</a>
           </div>
         </div>
-        <div class="visit-photo">
-          <img src="assets/front.jpg" alt="Never Sleep Convenience Store SCF 9 Phase 5 Mohali" loading="lazy" />
-          <div class="visit-hud">
-            <span>● OPEN RIGHT NOW</span>
-            <strong>SCF 9 · PHASE 5 · MOHALI</strong>
-          </div>
+
+        <div class="visit-img-card">
+          <img src="assets/front2.jpg" alt="Never Sleep Convenience Store Entrance Phase 5 Mohali" loading="lazy" />
         </div>
       </div>
     </section>
@@ -490,18 +324,18 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo-white.png" alt="Never Sleep Store" />
-        <p>Open 24 Hours. Because Your Needs Never Sleep.</p>
+      <div class="f-brand">
+        <img src="assets/logo-purple.png" alt="Never Sleep Store" class="logo-light" />
+        <img src="assets/logo-white.png" alt="Never Sleep Store" class="logo-dark" />
+        <p>Open 24 Hours · SCF 9, Phase 5, Mohali</p>
       </div>
-      <div class="footer-links">
-        <a href="#store">The Store</a>
-        <a href="#one-partner">1-Partner Model</a>
-        <a href="#numbers">Numbers</a>
-        <a href="#software">Software</a>
-        <a href="#apply">Franchise</a>
+      <div class="f-socials">
+        <a href="https://www.instagram.com/neversleepstore.01" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/neversleepstore.01" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://maps.google.com/?cid=14056000247931827379" target="_blank" rel="noopener">Google Maps (4.4★)</a>
+        <a href="tel:+919255570777">092555 70777</a>
       </div>
-      <div class="footer-copy">© 2026 Never Sleep Convenience Store · Phase 5, Mohali</div>
+      <div class="f-copy">© 2026 Never Sleep Convenience Store</div>
     </div>
   </footer>
 

@@ -1,4 +1,19 @@
-// Mobile Nav Toggle
+// Light / Dark Mode Toggle (Bright default)
+const root = document.documentElement;
+const themeToggle = document.getElementById("themeToggle");
+const savedTheme = localStorage.getItem("ns-theme");
+if (savedTheme === "dark" || savedTheme === "light") {
+  root.setAttribute("data-theme", savedTheme);
+}
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("ns-theme", next);
+  });
+}
+
+// Mobile Menu
 const menuBtn = document.getElementById("menuBtn");
 const navMenu = document.getElementById("navMenu");
 if (menuBtn && navMenu) {
@@ -8,43 +23,137 @@ if (menuBtn && navMenu) {
   );
 }
 
-// Interactive Royalty Estimator (Exact Brochure v24 Slabs)
-const slider = document.getElementById("salesSlider");
-const salesVal = document.getElementById("salesVal");
-const royaltyOut = document.getElementById("royaltyOut");
-const royaltyNote = document.getElementById("royaltyNote");
-const grossOut = document.getElementById("grossOut");
-
-function updateCalc() {
-  if (!slider) return;
-  const lakhs = parseFloat(slider.value);
-  const salesRs = lakhs * 100000;
-  salesVal.textContent = `₹${lakhs.toFixed(1)} Lakhs`;
-
-  let royalty = 0;
-  let note = "0% — Free up to ₹6L sales/mo";
-  if (lakhs <= 6) {
-    royalty = 0;
-    note = "0% — ₹0 royalty up to ₹6L/mo";
-  } else if (lakhs <= 10) {
-    royalty = Math.round(salesRs * 0.03);
-    note = "3% slab (₹6L – ₹10L monthly sales)";
-  } else {
-    royalty = Math.round(30000 + (salesRs - 1000000) * 0.01);
-    note = "₹30,000 + 1% above ₹10L monthly sales";
+// Live Mohali IST Time inside "OPEN NOW" pill
+const mohaliTime = document.getElementById("mohaliTime");
+function updateClock() {
+  if (!mohaliTime) return;
+  try {
+    const t = new Intl.DateTimeFormat("en-IN", {
+      timeZone: "Asia/Kolkata",
+      hour: "numeric",
+      minute: "2-digit",
+      hour12: true,
+    }).format(new Date());
+    mohaliTime.textContent = `${t} IST · Phase 5, Mohali`;
+  } catch {
+    mohaliTime.textContent = "24 Hours · Phase 5, Mohali";
   }
+}
+updateClock();
+setInterval(updateClock, 30000);
 
-  royaltyOut.textContent = royalty === 0 ? "₹0" : `₹${royalty.toLocaleString("en-IN")}`;
-  royaltyNote.textContent = note;
-  grossOut.textContent = `₹${((salesRs * 0.305) / 100000).toFixed(2)}L`;
+// Interactive "What We Stock" Categories -> Click to Reveal Real Brand Logos + "+ Many More"
+const CATEGORIES = {
+  imported: {
+    title: "Imported & Global",
+    desc: "Hard-to-find global chocolates, biscuits & drinks — fresh on our Mohali shelves.",
+    items: [
+      { img: "assets/brands/mrbeast-feastables.png", alt: "Feastables" },
+      { img: "assets/brands/lotus-biscoff.png", alt: "Lotus Biscoff" },
+      { img: "assets/brands/lindt.png", alt: "Lindt" },
+      { img: "assets/brands/takis.png", alt: "Takis" },
+      { img: "assets/brands/prime.svg", alt: "Prime" },
+    ],
+    more: "+ 100s More Imported Finds",
+  },
+  snacks: {
+    title: "Snacks & Munchies",
+    desc: "Sweet, salty, crunchy & late-night favourites stocked for every craving.",
+    items: [
+      { img: "assets/brands/cadbury-dairy-milk.png", alt: "Cadbury" },
+      { img: "assets/brands/kitkat.svg", alt: "KitKat" },
+      { img: "assets/brands/lays.png", alt: "Lay's" },
+      { img: "assets/brands/pringles.png", alt: "Pringles" },
+      { img: "assets/brands/takis.png", alt: "Takis" },
+    ],
+    more: "+ 200+ Snacks & Chocolates",
+  },
+  drinks: {
+    title: "Chilled Drinks & Energy",
+    desc: "Ice-cold soft drinks, iced coffee, hydration & energy cans ready 24×7.",
+    items: [
+      { img: "assets/brands/red-bull.svg", alt: "Red Bull" },
+      { img: "assets/brands/monster-energy.png", alt: "Monster Energy" },
+      { img: "assets/brands/starbucks.svg", alt: "Starbucks" },
+      { img: "assets/brands/prime.svg", alt: "Prime Hydration" },
+      { text: "Ice Cubes & Mixers" },
+    ],
+    more: "+ Full Chiller Wall In-Store",
+  },
+  trending: {
+    title: "Trending & New-Age D2C",
+    desc: "Shark Tank favourites, protein snacks & viral Indian brands everyone asks for.",
+    items: [
+      { img: "assets/brands/skippi.png", alt: "Skippi" },
+      { img: "assets/brands/beyond-snack.png", alt: "Beyond Snack" },
+      { img: "assets/brands/lets-try.png", alt: "Let's Try" },
+      { img: "assets/brands/alpino.png", alt: "Alpino" },
+      { img: "assets/brands/mrbeast-feastables.png", alt: "Feastables" },
+    ],
+    more: "+ New Drops Every Week",
+  },
+  daily: {
+    title: "Daily Groceries & Dairy",
+    desc: "Your quick 2-minute run for milk, bread, eggs, Maggi, biscuits & everyday pantry staples.",
+    items: [
+      { text: "Fresh Milk & Curd" },
+      { text: "Bread, Buns & Eggs" },
+      { text: "Instant Noodles & Pasta" },
+      { text: "Tea, Coffee & Sugar" },
+      { text: "Personal Care & Cosmetics" },
+    ],
+    more: "+ 1,500+ Daily Essentials",
+  },
+  party: {
+    title: "Party, Ice Cream Cakes & More",
+    desc: "Last-minute birthday plans, midnight house parties & everyday electronics sorted.",
+    items: [
+      { text: "Ice Cream Cakes" },
+      { text: "Party Ice Bags & Cups" },
+      { text: "Chilled Sodas & Tonics" },
+      { text: "Chargers & Cables" },
+      { text: "Candles & Gifting" },
+    ],
+    more: "+ Everything Else In-Store",
+  },
+};
+
+const catGrid = document.getElementById("catGrid");
+const drawerTitle = document.getElementById("drawerTitle");
+const drawerDesc = document.getElementById("drawerDesc");
+const drawerLogos = document.getElementById("drawerLogos");
+
+function renderCategory(key) {
+  const data = CATEGORIES[key];
+  if (!data || !drawerLogos) return;
+  drawerTitle.textContent = data.title;
+  drawerDesc.textContent = data.desc;
+  drawerLogos.innerHTML =
+    data.items
+      .map((item) =>
+        item.img
+          ? `<div class="dlogo"><img src="${item.img}" alt="${item.alt}" /></div>`
+          : `<div class="dlogo text-pill">${item.text}</div>`
+      )
+      .join("") + `<div class="dlogo more-tile">${data.more}</div>`;
 }
 
-if (slider) {
-  slider.addEventListener("input", updateCalc);
-  updateCalc();
+if (catGrid) {
+  catGrid.querySelectorAll(".cat-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      catGrid.querySelectorAll(".cat-card").forEach((b) => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
+      renderCategory(btn.dataset.cat);
+    });
+  });
+  renderCategory("imported");
 }
 
-// Franchise Application -> Direct Pre-filled WhatsApp Message to Harsh
+// Franchise Application -> Direct WhatsApp to Harsh
 const form = document.getElementById("franchiseForm");
 if (form) {
   form.addEventListener("submit", (e) => {
@@ -54,11 +163,14 @@ if (form) {
       "Hi Harsh, I'm applying for a Never Sleep 24x7 Franchise:",
       `• Name: ${d.get("name") || ""}`,
       `• Phone: ${d.get("phone") || ""}`,
-      `• City & Area: ${d.get("city") || ""}`,
-      `• Space Status: ${d.get("space") || ""}`,
+      `• City / State: ${d.get("city") || ""}`,
+      `• Location: ${d.get("space") || ""}`,
       d.get("notes") ? `• Notes: ${d.get("notes")}` : "",
     ].filter(Boolean);
-    const url = `https://wa.me/919255570777?text=${encodeURIComponent(lines.join("\n"))}`;
-    window.open(url, "_blank", "noopener");
+    window.open(
+      `https://wa.me/919255570777?text=${encodeURIComponent(lines.join("\n"))}`,
+      "_blank",
+      "noopener"
+    );
   });
 }
