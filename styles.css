@@ -33,6 +33,7 @@ html[data-theme="dark"] {
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
+html { scroll-padding-top: 48px; } /* menu links: headings stop below the fixed 76px bar */
 body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   background: var(--bg);

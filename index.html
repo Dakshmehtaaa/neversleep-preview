@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="styles.css" />
+  <script>try { const t = localStorage.getItem("ns-theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch {}</script>
 </head>
 <body>
   <!-- STICKY CLEAN HEADER -->
@@ -33,7 +34,7 @@
           <span class="ico-moon">🌙</span>
         </button>
         <a href="https://wa.me/919255570777?text=Hi%20Never%20Sleep%20Store%2C%20I%20would%20like%20to%20check%20an%20item." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Us</a>
-        <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">☰</button>
       </div>
     </div>
   </header>

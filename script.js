@@ -1,15 +1,12 @@
 // Light / Dark Mode Toggle (Bright default)
 const root = document.documentElement;
 const themeToggle = document.getElementById("themeToggle");
-const savedTheme = localStorage.getItem("ns-theme");
-if (savedTheme === "dark" || savedTheme === "light") {
-  root.setAttribute("data-theme", savedTheme);
-}
+// The saved choice is applied in the page head, before first paint.
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
-    localStorage.setItem("ns-theme", next);
+    try { localStorage.setItem("ns-theme", next); } catch { /* storage blocked: the choice lasts for this visit */ }
   });
 }
 
@@ -17,9 +14,13 @@ if (themeToggle) {
 const menuBtn = document.getElementById("menuBtn");
 const navMenu = document.getElementById("navMenu");
 if (menuBtn && navMenu) {
-  menuBtn.addEventListener("click", () => navMenu.classList.toggle("open"));
+  const setMenu = (open) => {
+    navMenu.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+  };
+  menuBtn.addEventListener("click", () => setMenu(!navMenu.classList.contains("open")));
   navMenu.querySelectorAll("a").forEach((a) =>
-    a.addEventListener("click", () => navMenu.classList.remove("open"))
+    a.addEventListener("click", () => setMenu(false))
   );
 }
 
